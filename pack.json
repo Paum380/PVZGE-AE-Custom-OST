@@ -1,0 +1,18 @@
+{
+  "uuid": "pao380.ancient_egypt_pack",
+  "name": "PVZ Altverz Ancient Egypt World OST",
+  "version": "1.0.0",
+  "author": "Pao380",
+  "description": "Replaces ancient egypt with pvz altverz music tracks.",
+  "packFormatVersion": 1,
+  "apiVersion": 2,
+  "gpNextVersion": "^1.5.0",
+  "requiredGpNextFeatures": [
+    "experimental.jsModding"
+  ],
+  "js": {
+    "entry": "scripts/main.js",
+    "startup": true,
+    "reloadable": false
+  }
+}
